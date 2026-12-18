@@ -18,6 +18,6 @@ export const cutouts = new Set([
   // Other thumbnails
   'sahanda-yumurta', 'sahanda-sucuklu', 'omlet-avokado', 'kasarli-tost',
   'karisik-tost', 'peynirli-tost', 'cheeseburger', 'citir-tavuk-burger', 'sinitzel', 'fish-chips', 'kofte-wrap', 'tavuk-wrap',
-  'kofte-bowl', 'sade-bowl', 'sarap-beyaz', 'sarap-rose', 'pankek',
+  'kofte-bowl', 'sade-bowl', 'falafel-bowl', 'avokado-bowl', 'penne-arrabiata', 'combo-tabagi', 'sarap-beyaz', 'sarap-rose', 'pankek',
   'peynirli-omlet', 'mantarli-omlet', 'sosis-tabagi',
 ]);
